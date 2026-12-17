@@ -1,0 +1,6 @@
+[BUILDER make.fun e1 — Explain Your Job to Grandma]
+Builder, JANGAN bundle/submit. Slug: u-namduong-dev1809-explain-your-job-to-grandma-in-one-0f0c5fa9. Verifikasi API competition brief/gate, requirements, entry-fee, quota(0; berbayar/sosial→stop), leaderboard zona+klaster.
+6+ draf berbeda (profesi/sudut beda), rank-drafts.py, terkuat+paling beda klaster.
+Kit FRESH https://make.fun/c/<slug>/kit → ~/workspace/makefun/grandma-e1-<rand4>-kitdl, init ~/workspace/makefun/grandma-e1-<rand4>. Flag→karantina rebuild nol.
+main.py stdlib entry.txt exact $MAKEFUN_OUTPUT_DIR. Tulis→jalanin→EDIT→jalanin→commit. README 3 badge LIVE slug, prompt.txt, repo baru, gh-flow push/about/verify, guard PASS.
+Handoff lengkap.
